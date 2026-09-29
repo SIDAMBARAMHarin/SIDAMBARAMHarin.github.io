@@ -2548,3 +2548,30 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+.portfolio-details-page .main {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.portfolio-details-page h1,
+.portfolio-details-page h2 {
+  text-align: center;
+}
+
+.portfolio-details-page p {
+  text-align: left;
+}
+
+.portfolio-details-page ul {
+  text-align: left;
+}
+
+.portfolio-details-page .row {
+  justify-content: center;
+}
+
+.portfolio-details-page .mb-5 > .btn {
+  display: block;
+  width: fit-content;
+  margin: auto;
+}
