@@ -1,42 +1,94 @@
-<div align="center"><img src="https://github.com/SIDAMBARAMHarin.png" width="115" alt="Avatar GitHub de Harin" />
-Harin Sidambaram
-Développement web & logiciel · BTS SIO SLAM
-<p> <a href="https://SIDAMBARAMHarin.github.io"> <img src="https://img.shields.io/badge/Entrer_dans_mon_univers-Visiter_mon_portfolio-9BBF9A?style=for-the-badge&labelColor=26352B" alt="Visiter mon portfolio"/> </a> </p><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=18&duration=3200&pause=1400&color=9BBF9A&center=true&vCenter=true&width=520&lines=Imaginer.+Concevoir.+Donner+vie.;Apprendre+%C3%A0+travers+chaque+projet.;Bienvenue+dans+mon+univers." alt="Accroche animée"/>
-<sub>Un espace où les idées prennent forme, projet après projet.</sub>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Salut%20%F0%9F%91%8B&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=bienvenue%20dans%20mon%20petit%20coin%20vert&descAlignY=60&descSize=20" alt="banniere" />
+
+<a href="https://TON-PORTFOLIO.fr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=5FAF6B&center=true&vCenter=true&width=600&lines=%F0%9F%A6%AD+Tout+mon+travail+est+sur+mon+portfolio+!;%F0%9F%8C%BF+Projets%2C+exp%C3%A9riences%2C+tout+est+l%C3%A0;%F0%9F%91%87+Clique+sur+le+bouton+ci-dessous" alt="Texte anime" />
+</a>
+
+<br/>
+
+<a href="https://TON-PORTFOLIO.fr">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%B1%20VOIR%20MON%20PORTFOLIO-5FAF6B?style=for-the-badge&labelColor=A8D8A0" alt="Voir mon portfolio" height="48"/>
+</a>
+
+<p><i>Tous mes projets y sont enregistrés, rends-moi visite ! 💚</i></p>
 
 </div>
+
+---
+
+## 🌿 À propos de moi
+
+<img align="right" width="130" src="https://github.com/TON-PSEUDO.png" alt="avatar" style="border-radius:50%"/>
+
+- 🦭 Curieux·se et toujours en train d'apprendre de nouvelles choses
+- 🌱 Je crée des petits projets utiles (et mignons) pour progresser
+- 💬 Parle-moi de code, de projets ou de tout autre sujet
+- 📍 France
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Mes outils
+
 <div align="center">
-À propos
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,git,github,vscode&theme=light" alt="langages et outils" />
+
 </div>
-Étudiant en BTS SIO option SLAM, je m'intéresse à la création d'applications et au développement web. J'aime explorer de nouvelles technologies, expérimenter et transformer des idées en réalisations concrètes, en accordant de l'importance autant à la fonctionnalité qu'à l'expérience.
 
-<div align="center"> <a href="https://SIDAMBARAMHarin.github.io"><strong>Découvrir mon parcours, mes compétences et mes réalisations sur mon portfolio ↗</strong></a> </div>
+> 💡 Ajoute ou retire des icônes dans l'URL : `i=html,css,js,...` (liste complète : [skillicons.dev](https://skillicons.dev))
+
+---
+
+## 🚀 Mes deux derniers projets
+
 <div align="center">
-Projets sélectionnés
-Quelques réalisations et explorations récentes.
 
-</div><table> <tr> <td width="50%" valign="top"><a href="https://github.com/SIDAMBARAMHarin/chatbot"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDAMBARAMHarin&repo=chatbot&theme=graywhite&hide_border=true&bg_color=F2F6F0&title_color=526B57&icon_color=8EAD91" alt="Carte du projet Chatbot IA"/> </a>
-Chatbot IA
-Un projet de chatbot autour de l'interaction avec une intelligence artificielle et d'une interface de conversation.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🤖 Chat Bot</h3>
+      <img src="https://img.shields.io/badge/Projet-Chat%20Bot-A8D8A0?style=flat-square" alt="chat bot"/>
+      <p>Un chat bot conversationnel pour discuter et répondre automatiquement.</p>
+      <a href="https://github.com/TON-PSEUDO/NOM-DU-REPO-CHATBOT">
+        <img src="https://img.shields.io/badge/Voir%20le%20projet-5FAF6B?style=for-the-badge" alt="voir chat bot"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <h3>🌤️ Tenki</h3>
+      <img src="https://img.shields.io/badge/Projet-Tenki-A8D8A0?style=flat-square" alt="tenki"/>
+      <p>Une application météo simple et agréable pour consulter le temps qu'il fait.</p>
+      <a href="https://github.com/TON-PSEUDO/NOM-DU-REPO-TENKI">
+        <img src="https://img.shields.io/badge/Voir%20le%20projet-5FAF6B?style=for-the-badge" alt="voir tenki"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/SIDAMBARAMHarin/chatbot">Explorer le dépôt ↗</a>
+</div>
 
-</td> <td width="50%" valign="top"><a href="https://github.com/SaniAslam/Tenki-Weather-Dashboard"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=SaniAslam&repo=Tenki-Weather-Dashboard&theme=graywhite&hide_border=true&bg_color=F0F3FB&title_color=536887&icon_color=9AAFD0" alt="Carte du projet Tenki"/> </a>
-Tenki · Collaboration
-Dashboard météo développé en collaboration avec un ami, autour de la consultation et de la présentation de données météorologiques.
+---
 
-<a href="https://github.com/SaniAslam/Tenki-Weather-Dashboard">Explorer le dépôt ↗</a>
+## 📊 Mon activité GitHub
 
-</td> </tr> </table>
 <div align="center">
-Technologies & outils
-<img src="https://skillicons.dev/icons?i=html,css,php,python,kotlin,mysql&theme=light" alt="HTML CSS PHP Python Kotlin MySQL"/></div>
+
+<img src="https://github-readme-stats.vercel.app/api?username=TON-PSEUDO&show_icons=true&hide_border=true&bg_color=00000000&title_color=5FAF6B&icon_color=7BC47F&text_color=4a6b4f" alt="stats" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON-PSEUDO&layout=compact&hide_border=true&bg_color=00000000&title_color=5FAF6B&text_color=4a6b4f" alt="langages" height="150"/>
+
+</div>
+
+---
+
 <div align="center">
-Retrouvez-moi
-<a href="https://github.com/SIDAMBARAMHarin"> <img src="https://img.shields.io/badge/GitHub-Explorer_mes_projets-26352B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> &nbsp; <a href="https://SIDAMBARAMHarin.github.io"> <img src="https://img.shields.io/badge/Portfolio-Mon univers-9BBF9A?style=for-the-badge&logoColor=26352B" alt="Portfolio"/> </a>
 
+<a href="https://TON-PORTFOLIO.fr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=7BC47F&center=true&vCenter=true&width=500&lines=Merci+de+ta+visite+!+%F0%9F%A6%AD;N'oublie+pas+de+passer+par+mon+portfolio+%F0%9F%8C%BF" alt="merci" />
+</a>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="pied de page" />
 
-<sub>Merci pour votre visite — au plaisir de partager la suite 🌱</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=9BBF9A&height=110&section=footer" width="100%" alt="Bandeau vert sauge"/></div>
+</div>
