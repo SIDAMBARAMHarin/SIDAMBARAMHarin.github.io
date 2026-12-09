@@ -2,7 +2,7 @@
 Harin Sidambaram
 Étudiant BTS SIO SLAM · Développement logiciel & web
 
-<a href="https://SIDAMBARAMHarin.github.io"> <img src="https://img.shields.io/badge/Portfolio-D%C3%A9couvrir%20mes%20projets-8EAD91?style=for-the-badge&logoColor=white" alt="Découvrir mon portfolio"/> </a> &nbsp; <a href="https://www.linkedin.com/in/harin-sidambaram-666a17383/"> <img src="https://img.shields.io/badge/LinkedIn-Connectons--nous-CCD9F2?style=for-the-badge&logo=linkedin&logoColor=344B70" alt="LinkedIn"/> </a>
+<a href="https://SIDAMBARAMHarin.github.io"> <img src="https://img.shields.io/badge/Portfolio-D%C3%A9couvrir%20mes%20projets-8EAD91?style=for-the-badge&logoColor=white" alt="Découvrir mon portfolio"/> </a> &nbsp; <a href="https://www.linkedin.com/in/harin-sidambaram-666a17383/">
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=2200&color=7F9F83&center=true&vCenter=true&width=520&lines=Concevoir+des+id%C3%A9es.+Les+concr%C3%A9tiser.;Curieux+%C3%A0+chaque+nouveau+projet.;Apprendre%2C+cr%C3%A9er%2C+progresser." alt="Phrase animée"/></div>
 À propos
 Actuellement étudiant en BTS SIO option SLAM, je m'intéresse à la conception et au développement d'applications.
