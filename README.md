@@ -20,6 +20,5 @@ Technologies
 Merci pour votre visite
 <a href="https://SIDAMBARAMHarin.github.io">Portfolio</a> ·
 <a href="https://github.com/SIDAMBARAMHarin">GitHub</a> ·
-<a href="https://www.linkedin.com/in/harin-sidambaram-666a17383/">LinkedIn</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8EAD91&height=75&section=footer" width="100%" alt="Bannière verte de fin"/></div>
